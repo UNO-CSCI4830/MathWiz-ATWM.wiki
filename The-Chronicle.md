@@ -1,10 +1,10 @@
 Here's a record of project development, as told by a mishmash of memos, notes, and other files. Just like *Half-Life*!
 
-#Orignial Pitch:
+# Orignial Pitch:
 
 [ProjPitch_Taliesin_Reese.docx](https://github.com/user-attachments/files/17603517/ProjPitch_Taliesin_Reese.docx)
 
-#Presentation 1:
+# Presentation 1:
 
 ## Meeting Records:
 
