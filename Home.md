@@ -33,6 +33,14 @@ Thanks, and have fun.
 * Adaptive Difficulty: Problems increase in difficulty providing an appropriate challenge.
 * Feedback: Instant feedback on answers & end game performance.
 
+## Members:
+* Taliesin Reese - Team Leader, Architect, Software Developer
+* John Millar - Quality Assurance, Software Developer
+* Zaid Kakish - Software Developer, Music Artist
+* Logan Jenison - Artist, Software Developer
+* Vladislav Plotnikov - Software Developer, Scribe
+* Drew Scebold - Software Developer
+
 ## Technology Stack
 * Programming Language: Python.
 * Library: Pygame for game development and rendering.
