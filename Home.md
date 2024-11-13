@@ -50,7 +50,7 @@ Thanks, and have fun.
 1. Clone repository: "git clone https://github.com/UNO-CSCI4830/MathWiz-ATWM.git"
 2. Navigate to the project directory: "cd path/to/MathWiz"
 3. Install the required dependencies: "pip install pygame" (Dependencies will be updates as the project develops.)
-4. Run the game: "python main.py" or click plan button in the editor.
+4. Run the game: "python main.py" or click play button in the editor.
 
 // What do add later on: 
        Screenshots assisting the user in installation process.
