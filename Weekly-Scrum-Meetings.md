@@ -100,3 +100,26 @@ Meeting agenda:
 2. Task priority order:
 * Establish a clear priority order for the next phase of tasks for efficiency of development.
 * Identified the most urgent tasks to be completed first.
+
+## Meeting of November 19th
+
+Meeting Agenda:
+* Add a new folder for tests.
+* Resolve issues with .gitignore and __pychache__ files.
+* Initiate code reviews.
+* Discuss the frequency of code reviews.
+* Review current task progress and assign new tasks.
+
+1. Adding a test folder:
+* Decided to create a new folder dedicated to tests to organize test scripts and related files. 
+* Discussed ways and practices for structuring test files to have easy maintenance & clarity.
+
+2. Initiating code review:
+* Agreed to start regular code reviews to maintain code quality and meet the requirements of the project.
+* Guidelines for reviewing code: readability, efficiency, adherence to existing style.
+* Make a code review after each major feature or significant change.
+
+3. Progress review and task assignment:
+* Reviews the current status of tasks.
+* Discussed task allocation and assigned new tasks to available team members.
+* Clarified task priorities for the rest of the semester.
