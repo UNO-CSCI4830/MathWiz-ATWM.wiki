@@ -123,3 +123,15 @@ Meeting Agenda:
 * Reviews the current status of tasks.
 * Discussed task allocation and assigned new tasks to available team members.
 * Clarified task priorities for the rest of the semester.
+
+## Meeting of November 27th
+
+1. Code Review Process:
+    * Established that the reviewer will be responsible for committing the reviewed code unless the code needs improvement.
+2. Taks Updates: 
+    * Discussed current tasks, including progress and any challenges faced.
+3. Unit Testing:
+    * Held a discussion about unit testing strategies and implementation.
+
+## Meeting of December 3rd
+
