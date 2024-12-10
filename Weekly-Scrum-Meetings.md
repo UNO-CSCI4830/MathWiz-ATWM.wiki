@@ -135,3 +135,11 @@ Meeting Agenda:
 
 ## Meeting of December 3rd
 
+1. Task Progress: 
+    * Reviewed the progress on current tasks and identified any issues.
+2. Future Goals: 
+    * Discussed and prioritized goals for upcoming work.
+3. Game Action Sounds:
+    * Planned the implementation of sound effects for various game actions, such as jumping, shooting, etc.
+4. Unit Testing:
+   * Continued the discussion on unit testing strategies and progress.
