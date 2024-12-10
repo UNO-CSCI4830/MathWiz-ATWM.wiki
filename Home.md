@@ -26,7 +26,7 @@ Players can progress through different levels and challenges that reinforce thes
 * Zaid Kakish - Software Developer, Music Artist
 * Logan Jenison - Artist, Software Developer
 * Vladislav Plotnikov - Software Developer, Scribe
-* Drew Scebold - Software Developer
+* Drew Scebold - Software Developer, Quality Assurance, Technical Support
 
 ## Technology Stack
 * Programming Language: Python.
