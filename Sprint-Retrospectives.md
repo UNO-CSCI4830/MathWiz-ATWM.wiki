@@ -6,7 +6,8 @@ Highlights:
 Challenges:
 * Overestimation of what could be accomplished within the limited time.
 * Minor issues with collaboration and managing GitHub.
-* Sprint 2 Retrospective:
+
+## Sprint 2 Retrospective:
 
 Highlights:
 * Effective workload distribution.
