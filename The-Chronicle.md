@@ -35,14 +35,3 @@ Here's a record of project development, as told by a mishmash of memos, notes, a
 ### Agenda 09/25/24:
 
 [Meeting Agenda 9-25-2021.txt](https://github.com/user-attachments/files/17603497/Meeting.Agenda.9-25-2021.txt)
-
-# Sprint One:
-
-## Meeting Records:
-
-<Insert meeting notes here>
-
-### Agenda 09/25/24:
-
-[Meeting Agenda 11-5-2021.txt](https://github.com/user-attachments/files/18102578/Meeting.Agenda.11-5-2021.txt)
-
