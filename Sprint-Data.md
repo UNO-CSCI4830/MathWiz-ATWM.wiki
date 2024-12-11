@@ -31,4 +31,38 @@ Here is where one can find information about the Sprits: What was planned, what 
 * Audio System
 
 # Sprint 2:
-TBD
+
+## Goals
+
+* Enemies
+* Bosses
+* Exponent level
+* Audio system
+* Menu upgrades
+* Unit testing
+* Level testing
+* Project documentation
+* Second level
+* Weapon select
+* Pause menu
+* Particle system
+* Volume controls
+
+## Completed
+
+* Enemies
+* Bosses
+* Exponent level
+* Audio system
+* Menu upgrades
+* Unit testing
+* Level testing
+* Project documentation
+* Second level
+
+## Backlog
+
+* Second level
+* Pause menu
+* Particle system
+* Volume control
