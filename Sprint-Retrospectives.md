@@ -1,17 +1,17 @@
 ## Sprint 1 Retrospective:
 
-# Highlights:
+### Highlights:
 * Good communication among team members.
 * Team members showed up consistently for weekly meetings.
-# Challenges:
+### Challenges:
 * Overestimation of what could be accomplished within the limited time.
 * Minor issues with collaboration and managing GitHub.
 
 ## Sprint 2 Retrospective:
 
-# Highlights:
+### Highlights:
 * Effective workload distribution.
 * Good management of tasks.
 * Strong teamwork and collaboration.
-# Challenges:
+### Challenges:
 * Trouble scheduling meetings due to conflicts in team members' availability.
